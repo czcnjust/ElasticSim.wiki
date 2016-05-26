@@ -1,8 +1,10 @@
-Welcome to the ElasticSim wiki! (Author: Zhicheng Cai, Nanjing University of Science and Technology, Nanjing, China https://www.researchgate.net/profile/Zhicheng_Cai2 )
+1.Welcome to the ElasticSim wiki! (Author: Zhicheng Cai, Nanjing University of Science and Technology, Nanjing, China https://www.researchgate.net/profile/Zhicheng_Cai2 )
 
-The ElasticSim has been developed based on CloudSim, details can be found in (http://www.cloudbus.org/cloudsim/ The CloudSim Team Melbourne, January 2012)
+2.The ElasticSim has been developed based on CloudSim, details can be found in (http://www.cloudbus.org/cloudsim/ The CloudSim Team Melbourne, January 2012)
 
-Steps to use the ElasticSim or to develope new resource provisioning algorithms for workflows are as follows:
+3.Workflow test instances can be found at the website (https://confluence.pegasus.isi.edu/display/pegasus/WorkflowGenerator).
+
+4.Steps to use the ElasticSim or to develope new resource provisioning algorithms for workflows are as follows:
 
 * Eclipse IDE for Java Developers (Version: Mars.1 Release (4.5.1) or later) and JavaSE 1.8 are recommended as the development platform.
 
