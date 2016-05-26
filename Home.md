@@ -6,3 +6,5 @@ Welcome to the ElasticSim wiki!
 
 3.The architecture of the eclipse project.
 ![workspace structure](https://github.com/czcnjust/ElasticSim/blob/master/ArchitectureOfEclipseProject.jpg)
+
+4. Run the main class ![Main Class](https://github.com/czcnjust/ElasticSim/blob/master/MainClass.jpg)
