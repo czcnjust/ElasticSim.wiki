@@ -11,7 +11,7 @@ Welcome to the ElasticSim wiki!
 
 ![Main Class](https://github.com/czcnjust/ElasticSim/blob/master/MainClass.jpg)
 
-* Click Static algorithm button and select an workflow instance file (dax file)
+* Click Static algorithm button and select an workflow instance file (dax file) which can be found in testinstances.zip (or generate them using a generatri in the website https://confluence.pegasus.isi.edu/display/pegasus/WorkflowGenerator).
 
  ![TestInstance](https://github.com/czcnjust/ElasticSim/blob/master/TestInstance.jpg)
  ![SelectWorkflowinstance](https://github.com/czcnjust/ElasticSim/blob/master/SelectWorkflowinstance.jpg)
