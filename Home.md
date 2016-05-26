@@ -1,2 +1,6 @@
 Welcome to the ElasticSim wiki!
-![workspace structure](https://github.com/czcnjust/ElasticSim/blob/master/structure_proc.jpg)
+
+1.Eclipse IDE for Java Developers (Version: Mars.1 Release (4.5.1) or later) is recommended as the development platform
+2.The complete project file of eclipse is provided. You can just download it and import it into your workspace directly. The dependent libraries have been included in the project folders.
+2.The architecture of the eclipse project.
+![workspace structure](https://github.com/czcnjust/ElasticSim/blob/master/ArchitectureOfEclipseProject.jpg)
