@@ -19,3 +19,5 @@ Welcome to the ElasticSim wiki!
 * A workflow scheduling result
 
  ![GuantChart](https://github.com/czcnjust/ElasticSim/blob/master/GuantChart.jpg)
+
+* Implementing your own resource provisioning or workflow scheduling algorithms by overiding the baseclass "BaseElasticSchedulingAlgorithm"
