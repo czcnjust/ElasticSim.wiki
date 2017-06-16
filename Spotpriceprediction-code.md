@@ -10,4 +10,4 @@
           https://CRAN.R-project.org/package=MSwM
      (2) the "TSA" library for ARIMA models 
           https://CRAN.R-project.org/package=TSA
-7. The code of Spot price prediction algorithms can be found at https://github.com/czcnjust/ElasticSim/blob/master/CodePricePrediction.zip
+7. The code of Spot price prediction algorithms can be found at https://github.com/czcnjust/ElasticSim/blob/master/CodeofSpotPricePrediction.zip
