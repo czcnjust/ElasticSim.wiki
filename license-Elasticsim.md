@@ -164,4 +164,4 @@ apply, that proxy's public statement of acceptance of any version is
 permanent authorization for you to choose that version for the
 Library.
 
-https://github.com/czcnjust/ElasticSim/blob/master/license-Elasticsim.txt
+https://github.com/czcnjust/ElasticSim/blob/master/license.txt
