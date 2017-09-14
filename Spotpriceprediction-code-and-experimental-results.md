@@ -16,7 +16,7 @@
 
 7. The code of Spot price prediction algorithms can be found on the website https://github.com/czcnjust/ElasticSim/blob/master/CodeofSpotPricePrediction170913.zip
 
-8. The details of experimental results can be found on the website 
+8. Details of experimental results can be found on the website 
 https://github.com/czcnjust/ElasticSim/blob/master/PricePredictionResults.pdf
 
 
