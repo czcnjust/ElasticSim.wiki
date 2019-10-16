@@ -10,20 +10,3 @@
 
 * The complete project file (MyworkflowsimV1.zip https://github.com/czcnjust/ElasticSim/blob/master/MyworkflowsimV1.zip) of eclipse is provided. You can just download it and import it into your workspace directly. The dependent libraries have been included in the project folders.
 
-* The architecture of the eclipse project.
-![workspace structure](https://github.com/czcnjust/ElasticSim/blob/master/ArchitectureOfEclipseProject.jpg)
-
-*  Run the main class 
-
-![Main Class](https://github.com/czcnjust/ElasticSim/blob/master/MainClass.jpg)
-
-* Click Static algorithm button and select a workflow instance file (dax file) which can be found in testinstances.zip (or generate them using a generatri at the website https://confluence.pegasus.isi.edu/display/pegasus/WorkflowGenerator).
-
- ![TestInstance](https://github.com/czcnjust/ElasticSim/blob/master/TestInstance.jpg)
- ![SelectWorkflowinstance](https://github.com/czcnjust/ElasticSim/blob/master/SelectWorkflowinstance.jpg)
-
-* A workflow scheduling result
-
- ![GuantChart](https://github.com/czcnjust/ElasticSim/blob/master/GuantChart.jpg)
-
-* Implementing your own resource provisioning or workflow scheduling algorithms by overiding the baseclass "BaseElasticSchedulingAlgorithm"
