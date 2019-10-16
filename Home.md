@@ -9,4 +9,5 @@
 * Eclipse IDE for Java Developers (Version: Mars.1 Release (4.5.1) or later) and JavaSE 1.8 are recommended as the development platform.
 
 * The complete project file (MyworkflowsimV1.zip https://github.com/czcnjust/ElasticSim/blob/master/MyworkflowsimV1.zip) of eclipse is provided. 
-
+GPL license：
+https://github.com/czcnjust/ElasticSim/wiki/license-Elasticsim
